@@ -1,0 +1,33 @@
+SyntaxError: Non-UTF-8 code starting with '\xb0' in file /home/ubuntu/cron_assignment/fetch_weather.py on line 44, but no encoding declared; see https://peps.python.org/pep-0263/ for details
+SyntaxError: Non-UTF-8 code starting with '\xb0' in file /home/ubuntu/cron_assignment/fetch_weather.py on line 45, but no encoding declared; see https://peps.python.org/pep-0263/ for details
+SyntaxError: Non-UTF-8 code starting with '\xb0' in file /home/ubuntu/cron_assignment/fetch_weather.py on line 45, but no encoding declared; see https://peps.python.org/pep-0263/ for details
+Traceback (most recent call last):
+  File "/home/ubuntu/cron_assignment/fetch_weather.py", line 3, in <module>
+    import mysql.connector
+ModuleNotFoundError: No module named 'mysql'
+Traceback (most recent call last):
+  File "/home/ubuntu/cron_assignment/fetch_weather.py", line 3, in <module>
+    import mysql.connector
+ModuleNotFoundError: No module named 'mysql'
+Traceback (most recent call last):
+  File "/home/ubuntu/cron_assignment/fetch_weather.py", line 3, in <module>
+    import mysql.connector
+ModuleNotFoundError: No module named 'mysql'
+Data tallennettu: Helsinki -1.77C broken clouds
+Data tallennettu: Helsinki -1.79C broken clouds
+Data tallennettu: Helsinki -1.9C broken clouds
+Data tallennettu: Helsinki -2.05C broken clouds
+Data tallennettu: Helsinki -2.19C broken clouds
+Data tallennettu: Helsinki -2.28C broken clouds
+Data tallennettu: Helsinki -2.41C broken clouds
+Data tallennettu: Helsinki -2.52C broken clouds
+Data tallennettu: Helsinki -2.61C broken clouds
+Data tallennettu: Helsinki -2.87C broken clouds
+Data tallennettu: Helsinki -2.95C broken clouds
+Data tallennettu: Helsinki -2.99C broken clouds
+Data tallennettu: Helsinki -3.31C broken clouds
+Data tallennettu: Helsinki -3.31C broken clouds
+Data tallennettu: Helsinki -3.74C broken clouds
+Data tallennettu: Helsinki -3.81C broken clouds
+Data tallennettu: Helsinki -3.78C broken clouds
+Data tallennettu: Helsinki -4.12C clear sky
